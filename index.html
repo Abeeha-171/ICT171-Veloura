@@ -3,134 +3,390 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Veloura - Project Proposal</title>
+<title>Veloura | Premium Abayas</title>
 
 <style>
-    body {
-        font-family: Arial, Helvetica, sans-serif;
-        margin: 0;
-        padding: 0;
-        background: #f7f7fb;
-        color: #222;
-        line-height: 1.6;
-    }
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
 
-    header {
-        background: #6c4f8a;
-        color: white;
-        padding: 25px;
-        text-align: center;
-    }
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:#faf7fc;
+color:#333;
+line-height:1.6;
+}
 
-    .container {
-        max-width: 900px;
-        margin: 30px auto;
-        background: white;
-        padding: 30px;
-        border-radius: 10px;
-        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    }
+nav{
+background:#4B2E83;
+padding:18px;
+text-align:center;
+position:sticky;
+top:0;
+}
 
-    h2 {
-        color: #6c4f8a;
-        margin-top: 25px;
-    }
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-weight:bold;
+font-size:18px;
+}
 
-    .info {
-        background: #eee;
-        padding: 15px;
-        border-radius: 8px;
-        margin-bottom: 20px;
-    }
+nav a:hover{
+color:#f8d7ff;
+}
 
-    p {
-        text-align: justify;
-    }
+.hero{
+background:linear-gradient(rgba(75,46,131,.75),rgba(75,46,131,.75)),
+url("https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1500&q=80");
+background-size:cover;
+background-position:center;
+height:500px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+padding:20px;
+}
 
-    footer {
-        text-align: center;
-        padding: 15px;
-        margin-top: 30px;
-        font-size: 14px;
-        color: #666;
-    }
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+}
+
+.btn{
+margin-top:30px;
+background:white;
+color:#4B2E83;
+padding:14px 28px;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+section{
+padding:70px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:25px;
+color:#4B2E83;
+font-size:36px;
+}
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:18px;
+}
+
+.products{
+display:flex;
+justify-content:space-between;
+gap:25px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+width:31%;
+min-width:280px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:380px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+text-align:center;
+color:#4B2E83;
+}
+
+.card p{
+padding:0 20px 25px;
+text-align:center;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:35px;
+}
+
+.feature{
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+.contact{
+background:#f3eef9;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:15px;
+margin-top:15px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:16px;
+}
+
+.contact button{
+margin-top:20px;
+padding:14px 30px;
+background:#4B2E83;
+color:white;
+border:none;
+border-radius:5px;
+font-size:18px;
+cursor:pointer;
+}
+
+footer{
+background:#4B2E83;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+@media(max-width:900px){
+
+.card{
+width:100%;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+}
 </style>
 
 </head>
 
 <body>
 
-<header>
-    <h1>Veloura</h1>
-    <p>Online Store for Stylish & Modest Abayas</p>
-</header>
+<nav>
 
-<div class="container">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#collection">Collection</a>
+<a href="#contact">Contact</a>
 
-    <div class="info">
-        <strong>Name:</strong> Umme Abeeha Rizvi<br>
-        <strong>ID:</strong> 35512264<br>
-        <strong>IP Address:</strong> 98.70.26.235
-    </div>
+</nav>
 
-    <h2>Project Proposal</h2>
+<section class="hero" id="home">
 
-    <p>
-        "Veloura" is an online store hosted in the cloud that offers women a curated selection of stylish and modest abayas.
-        The website aims to bridge the gap between traditional modest wear and modern fashion by offering customers a specialized
-        online shopping experience tailored to their needs. "Veloura" establishes a strong presence within the growing modest fashion
-        industry by combining elegance and comfort.
-    </p>
+<h1>Veloura</h1>
 
-    <p>
-        Many consumers face challenges when shopping online. General fashion retailers often provide limited abaya collections,
-        making it difficult for customers to find designs that align with their personal style and occasion-specific requirements.
-        Furthermore, limited sizing options, misleading product representations, and inadequate information about fabric quality
-        and garment specs are commonplace for online customers.
-    </p>
+<p>
+Timeless Elegance in Every Stitch
+</p>
 
-    <p>
-        To address these challenges, "Veloura" provides detailed product descriptions, high-resolution images, fabric information,
-        size guides, and occasion-based product categorization. To enhance customer convenience and engagement, it incorporates
-        customer accounts, secure payment methods, order tracking, and wish lists.
-    </p>
+<a href="#collection" class="btn">
+Explore Collection
+</a>
 
-    <p>
-        The website is hosted on a Microsoft Azure Virtual Machine, showcasing how cloud computing technologies may be used in
-        an e-commerce setting. Cloud infrastructure provides scalability, reliability, and accessibility, ensuring that the platform
-        can support increasing customer demand and future business growth.
-    </p>
+</section>
 
-    <p>
-        Future advancements could include AI-powered style recommendations that analyze consumer preferences and browsing habits
-        to suggest products aligned with their interests as the company expands.
-    </p>
+<section id="about">
 
-    <p>
-        In conclusion, "Veloura" aims to become a reputable destination for modest fashion by integrating cloud technologies
-        with e-commerce principles to provide a useful, approachable solution for the contemporary fashion sector.
-    </p>
+<h2>About Veloura</h2>
 
-    <h2>License Rationale</h2>
+<div class="about">
 
-    <p>
-        "Veloura" will use the MIT License for its operations. This license was chosen because it ensures that the original
-        copyright notice is still attached to the project while offering flexibility for the website's ongoing development
-        and upkeep. To provide services such as customer accounts, secure payment processing, order tracking, and wish lists,
-        "Veloura" relies on its website's functionality as an e-commerce platform.
-    </p>
+<p>
 
-    <p>
-        Future enhancements to these features are supported by the MIT License, which does not place substantial limitations
-        on development. It is a sensible option for a cloud-hosted online retail platform functioning in the modern digital marketplace
-        due to its ease of use and broad adoption.
-    </p>
+At Veloura, we believe that modest fashion should be elegant, luxurious, and empowering. Our carefully curated collection of premium abayas combines timeless craftsmanship with contemporary design, offering sophisticated styles for everyday wear, formal occasions, and special celebrations. Every piece is thoughtfully created using high-quality fabrics to provide comfort, confidence, and effortless elegance for women who value both fashion and modesty.
+
+</p>
 
 </div>
 
+</section>
+
+<section id="collection">
+
+<h2>Featured Collection</h2>
+
+<div class="products">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=700" alt="Black Abaya">
+
+<h3>Classic Black Abaya</h3>
+
+<p>
+
+A timeless everyday abaya crafted from premium lightweight fabric, designed to provide elegance, comfort, and effortless sophistication.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=700" alt="Luxury Abaya">
+
+<h3>Luxury Emerald Collection</h3>
+
+<p>
+
+Designed for special occasions, featuring graceful silhouettes and luxurious fabrics that make every moment unforgettable.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700" alt="Modern Abaya">
+
+<h3>Modern Beige Abaya</h3>
+
+<p>
+
+A contemporary design blending simplicity with elegance, perfect for women seeking comfort without compromising style.
+
+</p>
+
+</div>
+
+</div>
+
+</section><section>
+
+<h2>Why Choose Veloura?</h2>
+
+<div class="features">
+
+<div class="feature">
+
+<h3>Premium Quality</h3>
+
+<p>
+Every Veloura abaya is crafted using carefully selected premium fabrics that provide exceptional comfort, durability, and elegance.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Modern Modest Fashion</h3>
+
+<p>
+Our collections combine timeless modesty with contemporary fashion trends, creating pieces suitable for every occasion.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Elegant Craftsmanship</h3>
+
+<p>
+Attention to detail, refined tailoring, and sophisticated finishes ensure every garment reflects luxury and confidence.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Worldwide Inspiration</h3>
+
+<p>
+Inspired by modern women around the world, Veloura celebrates individuality while embracing graceful and modest fashion.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Veloura</h2>
+
+<p style="text-align:center; margin-bottom:30px;">
+Have questions about our collections? We'd love to hear from you.
+</p>
+
+<form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email Address">
+
+<input type="text" placeholder="Subject">
+
+<textarea rows="6" placeholder="Write your message here..."></textarea>
+
+<div style="text-align:center;">
+
+<button type="submit">
+Send Message
+</button>
+
+</div>
+
+</form>
+
+</section>
+
 <footer>
-    © 2026 Veloura Project
+
+<h3>Veloura</h3>
+
+<p>
+Luxury Modest Fashion | Premium Abaya Collection
+</p>
+
+<br>
+
+<p>
+Designed with elegance, inspired by confidence, and created for women who appreciate timeless modest fashion.
+</p>
+
+<br>
+
+<p>
+© 2026 Veloura. All Rights Reserved.
+</p>
+
 </footer>
 
 </body>
+
 </html>
